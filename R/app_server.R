@@ -129,6 +129,9 @@ app_server <- function(input, output, session, cfg) {
     }
   })
   
+  mod_tab_overzicht_server("overzicht", data, cfg, weergave, dataset, pathogenen,
+                           regios, gebied)
+  
   mod_tab_ggd_server("ggd",           data, cfg, weergave, dataset, pathogenen, alle_geselecteerd,
                      regios, gebied)
   mod_tab_ziekenhuizen_server("zh",   data, cfg)

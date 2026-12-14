@@ -224,12 +224,16 @@ body, .content-wrapper, .right-side, .wrapper { background: var(--amr-band) !imp
 
 /* ── ROW 2 ── */
 .amr-row2 .amr-micro-box,
-.amr-row2 .amr-regio-box {
+.amr-row2 .amr-regio-box,
+.amr-row2 .amr-ranking-box,
+.amr-row2 .amr-signaal-box {
   height: var(--row2-height) !important;
   display: flex; flex-direction: column; overflow: hidden;
 }
 .amr-row2 .amr-micro-box > .box-body,
-.amr-row2 .amr-regio-box > .box-body {
+.amr-row2 .amr-regio-box > .box-body,
+.amr-row2 .amr-ranking-box > .box-body,
+.amr-row2 .amr-signaal-box > .box-body {
   flex: 1; min-height: 0; overflow: hidden;
   padding: 10px 14px; display: flex; flex-direction: column;
 }
@@ -239,3 +243,74 @@ body, .content-wrapper, .right-side, .wrapper { background: var(--amr-band) !imp
 .amr-regio-box .leaflet,
 .amr-regio-box .shiny-html-output { flex: 1; min-height: 0; }
 .amr-regio-box .leaflet-container  { background: transparent !important; }
+
+/* ── OVERZICHT (home) ── */
+.amr-pathogeen-kiezer { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 6px 0; flex: 0 0 auto; }
+.amr-pathogeen-btn {
+  font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px;
+  border: 1px solid var(--amr-border); background: var(--amr-band);
+  color: var(--amr-muted); text-decoration: none; white-space: nowrap;
+}
+.amr-pathogeen-btn:hover  { background: var(--amr-blue-light); color: #fff; text-decoration: none; }
+.amr-pathogeen-btn.active { background: var(--amr-blue); color: #fff; border-color: var(--amr-blue); }
+
+.kpi-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+.amr-kpi.leeg {
+  grid-column: 1 / -1; background: var(--amr-band); box-shadow: none;
+  padding-bottom: 8px; display: flex; flex-direction: column; justify-content: center;
+}
+.amr-kpi.leeg::before { background: var(--amr-border); }
+.amr-kpi.leeg .kpi-title { color: var(--amr-muted); }
+.kpi-leeg-tekst { font-size: 12px; font-weight: 600; color: var(--amr-muted); }
+.amr-kpi-leeg {
+  grid-column: 1 / -1; display: flex; align-items: center; justify-content: center;
+  color: var(--amr-muted); font-size: 13px; font-weight: 600;
+}
+
+.amr-ranking-box .shiny-html-output,
+.amr-signaal-box .shiny-html-output { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.amr-ranking-grid {
+  flex: 1; min-height: 0; overflow-y: auto;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+}
+.amr-ranking-kop {
+  font-size: 10px; font-weight: 800; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--amr-muted); margin-bottom: 6px;
+}
+.amr-ranking-item {
+  display: flex; align-items: center; gap: 8px; margin-bottom: 5px;
+  font-size: 12px; font-weight: 600; color: var(--amr-text);
+  padding: 5px 8px; border-radius: 8px; background: var(--amr-band);
+}
+.amr-ranking-item .rank { font-weight: 900; color: var(--amr-muted); width: 14px; text-align: right; flex-shrink: 0; }
+.amr-ranking-item .naam { flex: 1; min-width: 0; }
+.amr-ranking-item .pct  { font-weight: 800; white-space: nowrap; }
+.amr-ranking-item .pct.up   { color: var(--amr-red); }
+.amr-ranking-item .pct.down { color: var(--amr-green); }
+.doelgroep-badge {
+  font-size: 10px; font-weight: 800; letter-spacing: .05em;
+  padding: 2px 7px; border-radius: 10px; color: #fff;
+}
+.amr-ranking-leeg { font-size: 12px; font-weight: 600; color: var(--amr-muted); }
+
+.amr-signalen-lijst { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; }
+.amr-signaal-chip {
+  display: flex; align-items: center; gap: 7px;
+  font-size: 12px; font-weight: 700; padding: 6px 10px;
+  border-radius: 10px; border: 1px solid;
+}
+.amr-signaal-chip .pijl { font-size: 11px; flex-shrink: 0; }
+.amr-signaal-chip.rood   { color: var(--amr-red);   background: rgba(208,75,69,.08);  border-color: rgba(208,75,69,.25); }
+.amr-signaal-chip.oranje { color: #E07B39;          background: rgba(224,123,57,.08); border-color: rgba(224,123,57,.25); }
+.amr-signaal-chip.groen  { color: var(--amr-green); background: rgba(46,173,101,.08); border-color: rgba(46,173,101,.25); }
+.amr-signaal-chip.blauw  { color: var(--amr-blue);  background: rgba(47,111,163,.08); border-color: rgba(47,111,163,.25); }
+
+/* ── Home-knop (huisje) uiterst links in de tabbalk ── */
+.amr-tabs-nav > li.amr-home-tab {
+  position: absolute; left: 12px; top: 50%; transform: translateY(-50%);
+}
+.amr-tabs-nav > li.amr-home-tab > a {
+  display: flex; align-items: center; justify-content: center;
+  width: 34px; height: 28px; padding: 0;
+}
+.amr-tabs-nav > li.amr-home-tab > a svg { display: block; }

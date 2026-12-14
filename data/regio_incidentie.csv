@@ -1079,3 +1079,219 @@ jaar,maand,provincie,nuts3,esbl,mrpa,mrsa,facre,vre,cre,fara,cpa,cpe,ca
 2024,12,Drenthe,Noord-Drenthe,9,1,4,0,0,0,0,0,0,0
 2024,12,Drenthe,Zuidoost-Drenthe,5,1,2,0,0,0,0,0,0,0
 2024,12,Drenthe,Zuidwest-Drenthe,7,1,2,0,0,0,0,0,0,0
+2025,1,Groningen,Delfzijl en omgeving,7,0,3,0,0,0,0,0,0,0
+2025,1,Groningen,Oost-Groningen,9,2,5,0,2,0,0,0,0,0
+2025,1,Groningen,Overig Groningen,14,2,5,0,0,0,0,0,0,0
+2025,1,Friesland,Noord-Friesland,6,0,1,0,1,0,0,0,0,0
+2025,1,Friesland,Zuidoost-Friesland,11,1,4,0,0,0,0,0,0,0
+2025,1,Friesland,Zuidwest-Friesland,9,1,3,0,0,0,0,0,1,0
+2025,1,Drenthe,Noord-Drenthe,9,2,5,0,1,0,0,0,1,0
+2025,1,Drenthe,Zuidoost-Drenthe,9,1,2,0,0,0,0,0,0,0
+2025,1,Drenthe,Zuidwest-Drenthe,9,1,4,0,0,0,0,0,0,0
+2025,2,Groningen,Delfzijl en omgeving,8,1,5,0,1,0,0,0,0,0
+2025,2,Groningen,Oost-Groningen,14,2,5,0,1,0,0,0,1,0
+2025,2,Groningen,Overig Groningen,11,1,3,0,1,0,0,0,0,0
+2025,2,Friesland,Noord-Friesland,12,1,4,0,0,0,0,0,0,0
+2025,2,Friesland,Zuidoost-Friesland,9,0,4,0,1,0,0,0,0,0
+2025,2,Friesland,Zuidwest-Friesland,10,2,5,0,1,0,0,0,0,0
+2025,2,Drenthe,Noord-Drenthe,9,1,4,0,0,0,0,0,0,0
+2025,2,Drenthe,Zuidoost-Drenthe,9,1,2,0,0,0,0,0,0,0
+2025,2,Drenthe,Zuidwest-Drenthe,3,1,2,0,1,0,0,0,0,0
+2025,3,Groningen,Delfzijl en omgeving,13,1,3,0,0,0,0,0,1,0
+2025,3,Groningen,Oost-Groningen,9,1,4,0,1,0,0,0,0,0
+2025,3,Groningen,Overig Groningen,9,2,6,0,1,0,0,0,0,0
+2025,3,Friesland,Noord-Friesland,6,1,4,0,1,0,0,0,0,0
+2025,3,Friesland,Zuidoost-Friesland,10,1,4,0,0,0,0,0,0,0
+2025,3,Friesland,Zuidwest-Friesland,12,1,2,0,1,0,0,0,0,0
+2025,3,Drenthe,Noord-Drenthe,8,1,5,0,1,0,0,0,0,0
+2025,3,Drenthe,Zuidoost-Drenthe,7,1,4,0,0,0,0,0,0,0
+2025,3,Drenthe,Zuidwest-Drenthe,6,1,3,0,0,0,0,0,0,0
+2025,4,Groningen,Delfzijl en omgeving,11,2,4,0,1,0,0,0,0,0
+2025,4,Groningen,Oost-Groningen,11,1,3,0,1,0,0,0,1,0
+2025,4,Groningen,Overig Groningen,13,1,2,0,0,0,0,0,0,0
+2025,4,Friesland,Noord-Friesland,7,0,2,0,1,0,0,0,0,0
+2025,4,Friesland,Zuidoost-Friesland,9,1,3,0,0,0,0,0,0,0
+2025,4,Friesland,Zuidwest-Friesland,6,2,3,0,1,0,0,0,0,0
+2025,4,Drenthe,Noord-Drenthe,10,2,3,0,0,0,0,0,0,0
+2025,4,Drenthe,Zuidoost-Drenthe,6,0,2,0,0,0,0,0,0,0
+2025,4,Drenthe,Zuidwest-Drenthe,5,1,4,0,0,0,0,0,0,0
+2025,5,Groningen,Delfzijl en omgeving,13,0,3,0,1,0,0,0,0,0
+2025,5,Groningen,Oost-Groningen,13,2,4,0,1,0,0,0,0,0
+2025,5,Groningen,Overig Groningen,7,2,4,0,0,0,0,0,0,0
+2025,5,Friesland,Noord-Friesland,12,1,3,0,1,0,0,0,1,0
+2025,5,Friesland,Zuidoost-Friesland,8,1,3,0,1,0,0,0,0,0
+2025,5,Friesland,Zuidwest-Friesland,9,2,4,0,0,0,0,0,1,0
+2025,5,Drenthe,Noord-Drenthe,11,0,3,0,1,0,0,0,1,0
+2025,5,Drenthe,Zuidoost-Drenthe,9,1,3,0,0,0,0,0,0,0
+2025,5,Drenthe,Zuidwest-Drenthe,6,0,4,0,0,0,0,0,0,0
+2025,6,Groningen,Delfzijl en omgeving,11,1,5,0,1,0,0,0,1,0
+2025,6,Groningen,Oost-Groningen,12,1,2,0,1,0,0,0,0,0
+2025,6,Groningen,Overig Groningen,11,2,3,0,0,0,0,0,0,0
+2025,6,Friesland,Noord-Friesland,7,1,2,0,1,0,0,0,1,0
+2025,6,Friesland,Zuidoost-Friesland,10,1,3,0,1,0,0,0,1,0
+2025,6,Friesland,Zuidwest-Friesland,11,1,3,0,0,0,0,0,1,0
+2025,6,Drenthe,Noord-Drenthe,8,0,3,0,1,0,0,0,0,0
+2025,6,Drenthe,Zuidoost-Drenthe,10,1,3,0,0,0,0,0,0,0
+2025,6,Drenthe,Zuidwest-Drenthe,9,0,2,0,1,0,0,0,0,0
+2025,7,Groningen,Delfzijl en omgeving,9,1,5,0,1,0,0,0,0,0
+2025,7,Groningen,Oost-Groningen,10,2,2,0,1,0,0,0,0,0
+2025,7,Groningen,Overig Groningen,12,1,3,0,1,0,0,0,1,0
+2025,7,Friesland,Noord-Friesland,12,1,3,0,1,0,0,0,0,0
+2025,7,Friesland,Zuidoost-Friesland,11,1,4,0,0,0,0,0,1,0
+2025,7,Friesland,Zuidwest-Friesland,8,2,3,0,0,0,0,0,1,0
+2025,7,Drenthe,Noord-Drenthe,8,0,4,0,0,0,0,0,0,0
+2025,7,Drenthe,Zuidoost-Drenthe,9,1,3,0,1,0,0,0,0,0
+2025,7,Drenthe,Zuidwest-Drenthe,5,1,2,0,0,0,0,0,0,0
+2025,8,Groningen,Delfzijl en omgeving,11,1,4,0,1,0,0,0,0,0
+2025,8,Groningen,Oost-Groningen,9,2,5,0,1,0,0,0,0,0
+2025,8,Groningen,Overig Groningen,13,1,4,0,0,0,0,0,0,0
+2025,8,Friesland,Noord-Friesland,9,1,4,0,1,0,0,0,0,0
+2025,8,Friesland,Zuidoost-Friesland,7,0,2,0,1,0,0,0,1,0
+2025,8,Friesland,Zuidwest-Friesland,12,2,3,0,0,0,0,0,0,0
+2025,8,Drenthe,Noord-Drenthe,9,1,2,0,0,0,0,0,0,0
+2025,8,Drenthe,Zuidoost-Drenthe,7,1,3,0,1,0,0,0,0,0
+2025,8,Drenthe,Zuidwest-Drenthe,7,1,3,0,0,0,0,0,0,0
+2025,9,Groningen,Delfzijl en omgeving,9,1,4,0,0,0,0,0,0,0
+2025,9,Groningen,Oost-Groningen,14,2,5,0,1,0,0,0,0,0
+2025,9,Groningen,Overig Groningen,9,2,4,0,1,0,0,0,0,0
+2025,9,Friesland,Noord-Friesland,6,1,6,0,1,0,0,0,0,0
+2025,9,Friesland,Zuidoost-Friesland,9,1,4,0,0,0,0,0,1,0
+2025,9,Friesland,Zuidwest-Friesland,7,1,3,0,1,0,0,0,0,0
+2025,9,Drenthe,Noord-Drenthe,8,0,3,0,1,0,0,0,0,0
+2025,9,Drenthe,Zuidoost-Drenthe,5,2,2,0,0,0,0,0,0,0
+2025,9,Drenthe,Zuidwest-Drenthe,9,1,4,0,0,0,0,0,0,0
+2025,10,Groningen,Delfzijl en omgeving,10,1,3,0,0,0,0,0,1,0
+2025,10,Groningen,Oost-Groningen,12,2,3,0,1,0,0,0,1,0
+2025,10,Groningen,Overig Groningen,9,1,2,0,1,0,0,0,0,0
+2025,10,Friesland,Noord-Friesland,9,1,3,0,0,0,0,0,0,0
+2025,10,Friesland,Zuidoost-Friesland,10,0,4,0,0,0,0,0,0,0
+2025,10,Friesland,Zuidwest-Friesland,9,1,3,0,1,0,0,0,0,0
+2025,10,Drenthe,Noord-Drenthe,9,1,2,0,1,0,0,0,0,0
+2025,10,Drenthe,Zuidoost-Drenthe,5,0,2,0,0,0,0,0,0,0
+2025,10,Drenthe,Zuidwest-Drenthe,6,0,2,0,0,0,0,0,0,0
+2025,11,Groningen,Delfzijl en omgeving,11,2,5,0,1,0,0,0,0,0
+2025,11,Groningen,Oost-Groningen,12,1,4,0,1,0,0,0,0,0
+2025,11,Groningen,Overig Groningen,9,1,3,0,1,0,0,0,0,0
+2025,11,Friesland,Noord-Friesland,7,1,3,0,1,0,0,0,0,0
+2025,11,Friesland,Zuidoost-Friesland,10,1,2,0,1,0,0,0,1,0
+2025,11,Friesland,Zuidwest-Friesland,8,1,1,0,0,0,0,0,0,0
+2025,11,Drenthe,Noord-Drenthe,8,1,3,0,0,0,0,0,0,0
+2025,11,Drenthe,Zuidoost-Drenthe,8,1,4,0,1,0,0,0,0,0
+2025,11,Drenthe,Zuidwest-Drenthe,4,1,2,0,1,0,0,0,0,0
+2025,12,Groningen,Delfzijl en omgeving,7,2,4,0,1,0,0,0,0,0
+2025,12,Groningen,Oost-Groningen,12,1,4,0,1,0,0,0,0,0
+2025,12,Groningen,Overig Groningen,6,2,4,0,1,0,0,0,0,0
+2025,12,Friesland,Noord-Friesland,8,2,3,0,1,0,0,0,0,0
+2025,12,Friesland,Zuidoost-Friesland,10,2,3,0,1,0,0,0,0,0
+2025,12,Friesland,Zuidwest-Friesland,9,1,4,0,1,0,0,0,1,0
+2025,12,Drenthe,Noord-Drenthe,3,2,3,0,0,0,0,0,0,0
+2025,12,Drenthe,Zuidoost-Drenthe,5,1,2,0,0,0,0,0,0,0
+2025,12,Drenthe,Zuidwest-Drenthe,8,0,1,0,1,0,0,0,0,0
+2026,1,Groningen,Delfzijl en omgeving,11,1,4,0,1,0,0,0,0,0
+2026,1,Groningen,Oost-Groningen,12,2,4,0,1,0,0,0,1,0
+2026,1,Groningen,Overig Groningen,11,1,6,0,1,0,0,0,0,0
+2026,1,Friesland,Noord-Friesland,6,1,4,0,1,0,0,0,0,0
+2026,1,Friesland,Zuidoost-Friesland,9,1,3,0,1,0,0,0,0,0
+2026,1,Friesland,Zuidwest-Friesland,8,1,3,0,0,0,0,0,0,0
+2026,1,Drenthe,Noord-Drenthe,8,1,4,0,0,0,0,0,0,0
+2026,1,Drenthe,Zuidoost-Drenthe,5,2,2,0,1,0,0,0,0,0
+2026,1,Drenthe,Zuidwest-Drenthe,6,1,5,0,0,0,0,0,0,0
+2026,2,Groningen,Delfzijl en omgeving,10,1,5,0,0,0,0,0,0,0
+2026,2,Groningen,Oost-Groningen,8,2,4,0,1,0,0,0,0,0
+2026,2,Groningen,Overig Groningen,10,1,3,0,1,0,0,0,0,0
+2026,2,Friesland,Noord-Friesland,7,1,2,0,0,0,0,0,0,0
+2026,2,Friesland,Zuidoost-Friesland,10,0,2,0,1,0,0,0,1,0
+2026,2,Friesland,Zuidwest-Friesland,7,1,4,0,1,0,0,0,0,0
+2026,2,Drenthe,Noord-Drenthe,3,0,2,0,1,0,0,0,0,0
+2026,2,Drenthe,Zuidoost-Drenthe,9,2,2,0,0,0,0,0,0,0
+2026,2,Drenthe,Zuidwest-Drenthe,13,0,3,0,1,0,0,0,0,0
+2026,3,Groningen,Delfzijl en omgeving,6,0,5,0,1,0,0,0,0,0
+2026,3,Groningen,Oost-Groningen,12,2,4,0,1,0,0,0,1,0
+2026,3,Groningen,Overig Groningen,11,1,3,0,1,0,0,0,0,0
+2026,3,Friesland,Noord-Friesland,7,1,4,0,1,0,0,0,0,0
+2026,3,Friesland,Zuidoost-Friesland,12,0,2,0,0,0,0,0,1,0
+2026,3,Friesland,Zuidwest-Friesland,8,1,4,0,1,0,0,0,0,0
+2026,3,Drenthe,Noord-Drenthe,9,1,3,0,0,0,0,0,0,0
+2026,3,Drenthe,Zuidoost-Drenthe,5,1,1,0,0,0,0,0,0,0
+2026,3,Drenthe,Zuidwest-Drenthe,6,0,3,0,1,0,0,0,0,0
+2026,4,Groningen,Delfzijl en omgeving,11,1,4,0,0,0,0,0,0,0
+2026,4,Groningen,Oost-Groningen,15,1,5,0,1,0,0,0,0,0
+2026,4,Groningen,Overig Groningen,13,2,4,0,1,0,0,0,0,0
+2026,4,Friesland,Noord-Friesland,8,1,3,0,1,0,0,0,0,0
+2026,4,Friesland,Zuidoost-Friesland,14,1,2,0,1,0,0,0,1,0
+2026,4,Friesland,Zuidwest-Friesland,11,1,3,0,1,0,0,0,0,0
+2026,4,Drenthe,Noord-Drenthe,5,0,2,0,1,0,0,0,0,0
+2026,4,Drenthe,Zuidoost-Drenthe,5,1,3,0,1,0,0,0,0,0
+2026,4,Drenthe,Zuidwest-Drenthe,8,1,4,0,0,0,0,0,0,0
+2026,5,Groningen,Delfzijl en omgeving,12,1,5,0,0,0,0,0,1,0
+2026,5,Groningen,Oost-Groningen,10,1,3,0,1,0,0,0,0,0
+2026,5,Groningen,Overig Groningen,11,1,3,0,0,0,0,0,1,0
+2026,5,Friesland,Noord-Friesland,7,1,4,0,1,0,0,0,0,0
+2026,5,Friesland,Zuidoost-Friesland,7,1,2,0,1,0,0,0,0,0
+2026,5,Friesland,Zuidwest-Friesland,8,1,3,0,1,0,0,0,0,0
+2026,5,Drenthe,Noord-Drenthe,5,0,6,0,1,0,0,0,0,0
+2026,5,Drenthe,Zuidoost-Drenthe,5,2,5,0,0,0,0,0,0,0
+2026,5,Drenthe,Zuidwest-Drenthe,8,1,3,0,1,0,0,0,0,0
+2026,6,Groningen,Delfzijl en omgeving,11,1,5,0,1,0,0,0,0,0
+2026,6,Groningen,Oost-Groningen,11,1,4,0,1,0,0,0,1,0
+2026,6,Groningen,Overig Groningen,13,2,3,0,0,0,0,0,0,0
+2026,6,Friesland,Noord-Friesland,7,1,6,0,1,0,0,0,0,0
+2026,6,Friesland,Zuidoost-Friesland,9,1,2,0,0,0,0,0,0,0
+2026,6,Friesland,Zuidwest-Friesland,6,2,2,0,1,0,0,0,0,0
+2026,6,Drenthe,Noord-Drenthe,3,0,3,0,0,0,0,0,0,0
+2026,6,Drenthe,Zuidoost-Drenthe,7,1,3,0,0,0,0,0,0,0
+2026,6,Drenthe,Zuidwest-Drenthe,8,1,4,0,1,0,0,0,0,0
+2026,7,Groningen,Delfzijl en omgeving,11,1,4,0,1,0,0,0,0,0
+2026,7,Groningen,Oost-Groningen,9,1,2,0,0,0,0,0,1,0
+2026,7,Groningen,Overig Groningen,7,2,4,0,1,0,0,0,0,0
+2026,7,Friesland,Noord-Friesland,8,0,3,0,0,0,0,0,0,0
+2026,7,Friesland,Zuidoost-Friesland,7,1,2,0,0,0,0,0,1,0
+2026,7,Friesland,Zuidwest-Friesland,9,2,3,0,1,0,0,0,1,0
+2026,7,Drenthe,Noord-Drenthe,6,1,3,0,0,0,0,0,0,0
+2026,7,Drenthe,Zuidoost-Drenthe,8,1,2,0,0,0,0,0,0,0
+2026,7,Drenthe,Zuidwest-Drenthe,3,1,4,0,0,0,0,0,0,0
+2026,8,Groningen,Delfzijl en omgeving,11,1,3,0,1,0,0,0,1,0
+2026,8,Groningen,Oost-Groningen,12,1,4,0,1,0,0,0,1,0
+2026,8,Groningen,Overig Groningen,12,2,4,0,1,0,0,0,0,0
+2026,8,Friesland,Noord-Friesland,8,1,3,0,1,0,0,0,0,0
+2026,8,Friesland,Zuidoost-Friesland,12,0,4,0,1,0,0,0,0,0
+2026,8,Friesland,Zuidwest-Friesland,7,2,3,0,0,0,0,0,0,0
+2026,8,Drenthe,Noord-Drenthe,10,1,3,0,0,0,0,0,0,0
+2026,8,Drenthe,Zuidoost-Drenthe,5,0,2,0,1,0,0,0,0,0
+2026,8,Drenthe,Zuidwest-Drenthe,5,1,3,0,0,0,0,0,0,0
+2026,9,Groningen,Delfzijl en omgeving,11,1,5,0,0,0,0,0,0,0
+2026,9,Groningen,Oost-Groningen,7,1,3,0,1,0,0,0,0,0
+2026,9,Groningen,Overig Groningen,12,2,2,0,1,0,0,0,0,0
+2026,9,Friesland,Noord-Friesland,12,1,4,0,1,0,0,0,0,0
+2026,9,Friesland,Zuidoost-Friesland,6,1,3,0,1,0,0,0,1,0
+2026,9,Friesland,Zuidwest-Friesland,8,0,5,0,0,0,0,0,1,0
+2026,9,Drenthe,Noord-Drenthe,9,1,3,0,0,0,0,0,0,0
+2026,9,Drenthe,Zuidoost-Drenthe,7,1,2,0,1,0,0,0,0,0
+2026,9,Drenthe,Zuidwest-Drenthe,6,0,1,0,0,0,0,0,0,0
+2026,10,Groningen,Delfzijl en omgeving,13,1,4,0,1,0,0,0,0,0
+2026,10,Groningen,Oost-Groningen,12,1,4,0,2,0,0,0,0,0
+2026,10,Groningen,Overig Groningen,11,1,5,0,1,0,0,0,0,0
+2026,10,Friesland,Noord-Friesland,10,1,2,0,1,0,0,0,0,0
+2026,10,Friesland,Zuidoost-Friesland,7,1,3,0,0,0,0,0,0,0
+2026,10,Friesland,Zuidwest-Friesland,8,1,3,0,1,0,0,0,0,0
+2026,10,Drenthe,Noord-Drenthe,8,0,2,0,0,0,0,0,0,0
+2026,10,Drenthe,Zuidoost-Drenthe,9,1,3,0,0,0,0,0,0,0
+2026,10,Drenthe,Zuidwest-Drenthe,3,0,4,0,1,0,0,0,0,0
+2026,11,Groningen,Delfzijl en omgeving,12,1,4,0,1,0,0,0,1,0
+2026,11,Groningen,Oost-Groningen,14,1,4,0,1,0,0,0,0,0
+2026,11,Groningen,Overig Groningen,10,1,2,0,1,0,0,0,1,0
+2026,11,Friesland,Noord-Friesland,10,0,3,0,1,0,0,0,0,0
+2026,11,Friesland,Zuidoost-Friesland,8,1,3,0,1,0,0,0,0,0
+2026,11,Friesland,Zuidwest-Friesland,10,2,4,0,1,0,0,0,0,0
+2026,11,Drenthe,Noord-Drenthe,10,0,1,0,1,0,0,0,0,0
+2026,11,Drenthe,Zuidoost-Drenthe,5,1,3,0,0,0,0,0,0,0
+2026,11,Drenthe,Zuidwest-Drenthe,6,1,4,0,0,0,0,0,0,0
+2026,12,Groningen,Delfzijl en omgeving,16,2,4,0,0,0,0,0,1,0
+2026,12,Groningen,Oost-Groningen,14,1,3,0,1,0,0,0,0,0
+2026,12,Groningen,Overig Groningen,11,1,2,0,1,0,0,0,0,0
+2026,12,Friesland,Noord-Friesland,8,1,4,0,1,0,0,0,0,0
+2026,12,Friesland,Zuidoost-Friesland,7,1,4,0,0,0,0,0,0,0
+2026,12,Friesland,Zuidwest-Friesland,8,0,2,0,1,0,0,0,0,0
+2026,12,Drenthe,Noord-Drenthe,9,1,4,0,0,0,0,0,0,0
+2026,12,Drenthe,Zuidoost-Drenthe,5,1,1,0,1,0,0,0,0,0
+2026,12,Drenthe,Zuidwest-Drenthe,7,0,4,0,0,0,0,0,0,0

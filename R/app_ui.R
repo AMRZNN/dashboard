@@ -88,7 +88,7 @@ app_ui <- function(cfg) {
                                    tags$input(type = "checkbox", class = "amr-pathogeen-check",
                                               `data-group` = "resp", `data-value` = nm,
                                               checked = if (nm %in% c("Influenza A","Influenza B",
-                                                                    "RSV","SARS-CoV-2")) "checked",
+                                                                      "RSV","SARS-CoV-2")) "checked",
                                               onchange = "onPathogenChange()"),
                                    tags$span(nm)
                         )
@@ -147,11 +147,13 @@ app_ui <- function(cfg) {
       
       # Tabbar — volledige breedte
       tags$div(class = "amr-tabbar",
-               tags$span(class = "amr-tabbar-label", "Doelgroepen:"),
                tags$ul(
                  class = "nav nav-pills amr-tabs-nav",
-                 tags$li(class = "active",
-                         tags$a(href = "#ggd", `data-toggle` = "tab", "GGD (FICTIEF)")),
+                 tags$li(class = "active amr-home-tab",
+                         tags$a(href = "#overzicht", `data-toggle` = "tab",
+                                title = "Home", `aria-label` = "Home",
+                                HTML('<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5a.5.5 0 0 0 .5.5h4v-6h4v6h4a.5.5 0 0 0 .5-.5V10"/></svg>'))),
+                 tags$li(tags$a(href = "#ggd", `data-toggle` = "tab", "GGD (FICTIEF)")),
                  tags$li(tags$a(href = "#zh",  `data-toggle` = "tab", "Ziekenhuizen")),
                  tags$li(tags$a(href = "#lab", `data-toggle` = "tab", "Laboratoria")),
                  tags$li(tags$a(href = "#ha",  `data-toggle` = "tab", "Huisartsen")),
@@ -186,11 +188,12 @@ app_ui <- function(cfg) {
           class = "amr-content",
           tags$div(
             class = "tab-content",
-            tags$div(class = "tab-pane active", id = "ggd",  mod_tab_ggd_ui("ggd")),
-            tags$div(class = "tab-pane",        id = "zh",   mod_tab_ziekenhuizen_ui("zh")),
-            tags$div(class = "tab-pane",        id = "lab",  mod_tab_laboratoria_ui("lab")),
-            tags$div(class = "tab-pane",        id = "ha",   mod_tab_huisartsen_ui("ha")),
-            tags$div(class = "tab-pane",        id = "vh",   mod_tab_verpleeghuizen_ui("vh"))
+            tags$div(class = "tab-pane active", id = "overzicht", mod_tab_overzicht_ui("overzicht")),
+            tags$div(class = "tab-pane",        id = "ggd",       mod_tab_ggd_ui("ggd")),
+            tags$div(class = "tab-pane",        id = "zh",        mod_tab_ziekenhuizen_ui("zh")),
+            tags$div(class = "tab-pane",        id = "lab",       mod_tab_laboratoria_ui("lab")),
+            tags$div(class = "tab-pane",        id = "ha",        mod_tab_huisartsen_ui("ha")),
+            tags$div(class = "tab-pane",        id = "vh",        mod_tab_verpleeghuizen_ui("vh"))
           )
         )
       ),

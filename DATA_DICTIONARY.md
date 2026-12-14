@@ -114,8 +114,8 @@ De lijst met virussen staat ook in `config.yml` (`respiratoir.alle_virussen`). E
 **Gegenereerde, fictieve BRMO-data** voor het tabblad "GGD (FICTIEF)". Zelfde structuur als Certe BRMO, maar alleen Noord-Nederland.
 
 - **Pad:** `data/regio_incidentie.csv` (`paths.regio`)
-- **Granulariteit:** één rij per `jaar` × `maand` × `nuts3`; volledig (10 jaar × 12 maanden × 9 regio's)
-- **Periode:** januari 2015 t/m december 2024 · 1.080 rijen · 14 kolommen
+- **Granulariteit:** één rij per `jaar` × `maand` × `nuts3`; volledig (12 jaar × 12 maanden × 9 regio's)
+- **Periode:** januari 2015 t/m december 2026 · 1.296 rijen · 14 kolommen. 2015 t/m 2024 is de oorspronkelijke set; 2025 en 2026 zijn fictief aangevuld (steekproef uit de verdeling van 2022 t/m 2024 per regio en pathogeen) zodat de periode gelijk loopt met de Certe-data
 - **Verversing:** elke 5 seconden gecontroleerd op wijzigingen
 
 | Kolom | Type | Betekenis | Bereik |
